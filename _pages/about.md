@@ -12,7 +12,7 @@ redirect_from:
         <div class="about-intro-copy">
             <h1 class="about-intro-name">Mingjie Zhang (张明杰)</h1>
 
-            <p>I am an MPhil student at <a href="https://www.hkust-gz.edu.cn/">The Hong Kong University of Science and Technology (Guangzhou)</a>, supervised by <a href="https://robotics-star.com/people">Prof. Boyu ZHOU</a> (周博宇) and <a href="https://personal.hkust-gz.edu.cn/junma/people-page.html">Prof. Jun MA</a> (马骏). I also work at <a href="https://robotics-star.com/people">STAR Robotics Lab</a>, Southern University of Science and Technology.</p>
+            <p>I am a PhD student at <a href="https://www.hkust-gz.edu.cn/">The Hong Kong University of Science and Technology (Guangzhou)</a>, supervised by <a href="https://robotics-star.com/people">Prof. Boyu ZHOU</a> (周博宇) and <a href="https://personal.hkust-gz.edu.cn/junma/people-page.html">Prof. Jun MA</a> (马骏). I also work at <a href="https://robotics-star.com/people">STAR Robotics Lab</a>, Southern University of Science and Technology.</p>
 
             <p>My research lies at the intersection of <strong>Robotics</strong> and <strong>Embodied AI</strong>.</p>
         </div>
@@ -52,6 +52,24 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
 
 
 <div class="publication-list">
+    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+        <tr>
+            <td style="padding:10px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
+              <img src="../images/publications/hero_real_world.gif" alt="HERO robot exploring an underground parking garage" style="border-style: none" loading="lazy">
+            </td>
+            <td style="padding:10px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
+                <papertitle class="papertitle--compact"><strong>HERO: Hierarchical Region-Aware Reinforcement Learning for Autonomous Exploration</strong>
+                </papertitle>
+                <br>
+                Xulin Xiao, Shengyi Liang, <strong><u>Mingjie Zhang</u></strong>, Chengkai Wu, Chen Chen, Zhigang Li, Jinni Zhou, Jun Ma, Boyu Zhou†
+                <br>
+                <em>Submitted to ICRA 2027.</em><br>
+                <a href="https://arxiv.org/abs/2611.30072"><img alt="Paper" src="https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv&logoColor=white"/></a>
+                <a href="https://www.bilibili.com/video/BV1tHaA6qEao/"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&logoColor=white"/></a>
+                <br>
+            </td>
+        </tr>
+    </table>
     <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
         <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
             <td style="padding:10px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
@@ -229,7 +247,7 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
     </li>
     <li>
         <span class="service-label">Journal Reviewer</span>
-        <span class="service-meta">RA-L, T-RO, JFR</span>
+        <span class="service-meta">RA-L, T-RO, JFR, TASE</span>
     </li>
 </ul>
 
