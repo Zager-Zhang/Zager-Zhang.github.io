@@ -538,7 +538,8 @@
     width: 70% !important;
   }
 
-  .publication-list td[style*="width:25%"] > img[src*="images/publications/"] {
+  .publication-list td[style*="width:25%"] > img[src*="images/publications/"],
+  .publication-list .publication-video {
     display: block;
     width: 100%;
     max-width: none;
@@ -558,6 +559,10 @@
     .publication-list table tr > td:last-child {
       width: 68% !important;
     }
+  }
+
+  .publication-list .publication-video {
+    border-radius: 10px;
   }
 
   img[src*="images/publications/"] {
@@ -647,7 +652,8 @@
       padding: 8px 12px 12px !important;
     }
 
-    .publication-list td[style*="width:25%"] img[src*="images/publications/"] {
+    .publication-list td[style*="width:25%"] img[src*="images/publications/"],
+    .publication-list .publication-video {
       width: 100%;
       max-width: 360px;
       height: auto;

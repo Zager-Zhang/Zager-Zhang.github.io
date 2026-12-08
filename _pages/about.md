@@ -52,10 +52,26 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
 
 
 <div class="publication-list">
+    <table class="publication-highlight" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+        <tr>
+            <td style="padding:10px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
+              <video class="publication-video" width="640" height="360" autoplay muted loop playsinline controls preload="metadata" poster="{{ '/images/publications/smart_exploration.jpg' | relative_url }}" aria-label="SMART robot exploring a home and building scene memory" src="{{ '/images/publications/smart_exploration.mp4' | relative_url }}"></video>
+            </td>
+            <td style="padding:10px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
+                <papertitle class="papertitle--compact"><strong>Self-Refining Scene Memory toward Open-World Robot Autonomy</strong></papertitle>
+                <br>
+                <strong><u>Mingjie Zhang*</u></strong>, Tengkai Zhuang*, Xinlu Yan, Chengkai Wu, Guiyong Zheng, Jinni Zhou, Jie Mei, Jun Ma, Boyu Zhou†
+                <br>
+                <em>arXiv Preprint, 2026.</em><br>
+                <a href="https://arxiv.org/abs/2612.09451"><img alt="Paper" src="https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv&logoColor=white"/></a>
+                <br>
+            </td>
+        </tr>
+    </table>
     <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
         <tr>
             <td style="padding:10px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
-              <img src="../images/publications/hero_real_world.gif" alt="HERO robot exploring an underground parking garage" style="border-style: none" loading="lazy">
+              <video class="publication-video" width="640" height="360" autoplay muted loop playsinline controls preload="metadata" poster="{{ '/images/publications/hero_real_world.jpg' | relative_url }}" aria-label="HERO robot exploring an underground parking garage" src="{{ '/images/publications/hero_real_world.mp4' | relative_url }}"></video>
             </td>
             <td style="padding:10px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
                 <papertitle class="papertitle--compact"><strong>HERO: Hierarchical Region-Aware Reinforcement Learning for Autonomous Exploration</strong>
