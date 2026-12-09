@@ -69,6 +69,7 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
                 <br>
                 <em>arXiv Preprint, 2026.</em><br>
                 <a href="https://arxiv.org/abs/2612.09451"><img alt="Paper" src="https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv&logoColor=white"/></a>
+                <a href="https://www.bilibili.com/video/BV1uoyfzLEkR/"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&logoColor=white"/></a>
                 <br>
             </td>
         </tr>
