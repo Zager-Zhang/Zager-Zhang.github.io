@@ -3,6 +3,7 @@ layout: single
 title: "Selected Projects"
 permalink: /projects/
 author_profile: true
+demo_videos: true
 ---
 
 <div class="project-showcase">
@@ -12,7 +13,7 @@ author_profile: true
 
     <article class="project-card">
         <div class="project-card__media">
-            <img src="{{ '/images/projects/titan.jpg' | relative_url }}" alt="Titan humanoid combat robot">
+            <img src="{{ '/images/projects/titan.webp' | relative_url }}" alt="Titan humanoid combat robot" width="960" height="630" loading="lazy" decoding="async">
         </div>
         <div class="project-card__body">
             <h3 class="project-card__title">Design and Development of Titan: A Humanoid Combat Robot</h3>
@@ -27,7 +28,7 @@ author_profile: true
 
     <article class="project-card">
         <div class="project-card__media">
-            <img src="{{ '/images/projects/teleoperation.gif' | relative_url }}" alt="Teleoperation system visualization">
+            {% include demo-video.html path="/images/projects/teleoperation" label="Teleoperation system visualization" width=864 height=486 poster_extension=".webp" %}
         </div>
         <div class="project-card__body">
             <h3 class="project-card__title">Multi-sensor Fusion Teleoperation for Robotic Manipulators</h3>
@@ -42,8 +43,8 @@ author_profile: true
 
     <article class="project-card">
         <div class="project-card__media project-card__media--split">
-            <img src="{{ '/images/projects/formation.gif' | relative_url }}" alt="UAV swarm formation flight">
-            <img src="{{ '/images/projects/transformation.gif' | relative_url }}" alt="UAV swarm formation transformation">
+            {% include demo-video.html path="/images/projects/formation" label="UAV swarm formation flight" width=864 height=486 poster_extension=".webp" %}
+            {% include demo-video.html path="/images/projects/transformation" label="UAV swarm formation transformation" width=864 height=486 poster_extension=".webp" %}
         </div>
         <div class="project-card__body">
             <h3 class="project-card__title">UAV Swarm Formation Transformation</h3>
@@ -58,7 +59,7 @@ author_profile: true
 
     <article class="project-card">
         <div class="project-card__media">
-            <img src="{{ '/images/projects/cave_exploration.gif' | relative_url }}" alt="Autonomous cave exploration visualization">
+            {% include demo-video.html path="/images/projects/cave_exploration" label="Autonomous cave exploration visualization" width=960 height=540 poster_extension=".webp" %}
         </div>
         <div class="project-card__body">
             <h3 class="project-card__title">Autonomous UAV Exploration of Unknown Mine Environments</h3>

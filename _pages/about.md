@@ -1,6 +1,7 @@
 ---
 permalink: /
 author_profile: false
+demo_videos: true
 redirect_from: 
   - /about/
   - /about.html
@@ -18,7 +19,7 @@ redirect_from:
         </div>
 
         <div class="about-intro-side">
-            <img class="about-intro-avatar" src="{{ '/images/profile/zmj2.png' | relative_url }}" alt="Mingjie Zhang profile photo">
+            <img class="about-intro-avatar" src="{{ '/images/profile/zmj2.webp' | relative_url }}" alt="Mingjie Zhang profile photo" width="170" height="170">
         </div>
     </div>
 </div>
@@ -55,7 +56,7 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
     <table class="publication-highlight" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
         <tr>
             <td style="padding:10px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
-              <video class="publication-video" width="640" height="360" autoplay muted loop playsinline controls preload="metadata" poster="{{ '/images/publications/smart_exploration.jpg' | relative_url }}" aria-label="SMART robot exploring a home and building scene memory" src="{{ '/images/publications/smart_exploration.mp4' | relative_url }}"></video>
+              {% include demo-video.html path="/images/publications/smart_exploration" label="SMART robot exploring a home and building scene memory" width=640 height=360 poster_extension=".jpg" %}
             </td>
             <td style="padding:10px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
                 <papertitle class="papertitle--compact"><strong>Self-Refining Scene Memory toward Open-World Robot Autonomy</strong></papertitle>
@@ -71,7 +72,7 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
     <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
         <tr>
             <td style="padding:10px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
-              <video class="publication-video" width="640" height="360" autoplay muted loop playsinline controls preload="metadata" poster="{{ '/images/publications/hero_real_world.jpg' | relative_url }}" aria-label="HERO robot exploring an underground parking garage" src="{{ '/images/publications/hero_real_world.mp4' | relative_url }}"></video>
+              {% include demo-video.html path="/images/publications/hero_real_world" label="HERO robot exploring an underground parking garage" width=640 height=360 poster_extension=".jpg" %}
             </td>
             <td style="padding:10px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
                 <papertitle class="papertitle--compact"><strong>HERO: Hierarchical Region-Aware Reinforcement Learning for Autonomous Exploration</strong>
@@ -89,7 +90,7 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
     <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
         <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
             <td style="padding:10px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
-              <img src="../images/publications/continuous_mobile_manipulation.gif" alt="Continuous Mobile Manipulation Demonstration" style="border-style: none" >
+              {% include demo-video.html path="/images/publications/continuous_mobile_manipulation" label="Continuous Mobile Manipulation Demonstration" width=480 height=270 poster_extension=".webp" %}
             </td>
             <td style="padding:10px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
                 <papertitle class="papertitle--compact"><strong>Synergizing Efficiency and Reliability for Continuous Mobile Manipulation</strong>
@@ -107,7 +108,7 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
     <table class="publication-highlight" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
         <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
             <td style="padding:10px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
-              <img src="../images/publications/c2_explorer_forest_demo.gif" alt="C²-Explorer Demonstration" style="border-style: none" >
+              {% include demo-video.html path="/images/publications/c2_explorer_forest_demo" label="C²-Explorer Demonstration" width=600 height=338 poster_extension=".webp" %}
             </td>
             <td style="padding:10px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
                 <papertitle class="papertitle--compact"><strong>C²-Explorer: Contiguity-Driven Task Allocation with Connectivity-Aware Task Representation for Decentralized Multi-UAV Exploration</strong>
@@ -129,7 +130,7 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
     <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
         <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
             <td style="padding:10px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
-              <img src="../images/publications/onfly.gif" alt="OnFly Demonstration" style="border-style: none" >
+              {% include demo-video.html path="/images/publications/onfly" label="OnFly Demonstration" width=600 height=338 poster_extension=".webp" %}
             </td>
             <td style="padding:10px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
                 <papertitle><strong>OnFly: Onboard Zero-Shot Aerial Vision-Language Navigation toward Safety and Efficiency</strong>
@@ -151,7 +152,7 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
     <table class="publication-highlight" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
         <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
             <td style="padding:10px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
-              <img src="../images/publications/apexnav_demo.gif" alt="ApexNav Demonstration" style="border-style: none" >
+              {% include demo-video.html path="/images/publications/apexnav_demo" label="ApexNav Demonstration" width=400 height=226 poster_extension=".webp" %}
             </td>
             <td style="padding:10px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
                 <papertitle><strong>ApexNav: An Adaptive Exploration Strategy for Zero-Shot Object Navigation with Target-centric Semantic Fusion</strong>
@@ -175,7 +176,7 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
     <table class="publication-highlight" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
         <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
             <td style="padding:10px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
-              <img src="../images/publications/pisa.gif" alt="SOAR Demonstration" style="border-style: none" >
+              {% include demo-video.html path="/images/publications/pisa" label="SOAR Demonstration" width=600 height=338 poster_extension=".webp" %}
             </td>
             <td style="padding:10px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
                 <papertitle><strong>SOAR: Simultaneous Exploration and Photographing with Heterogeneous UAVs for Fast Autonomous Reconstruction</strong>
@@ -199,7 +200,7 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
     <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
         <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
             <td style="padding:10px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
-              <img src="../images/publications/fc.gif" alt="FC-Planner Demonstration" style="border-style: none" >
+              {% include demo-video.html path="/images/publications/fc" label="FC-Planner Demonstration" width=600 height=388 poster_extension=".webp" %}
             </td>
             <td style="padding:10px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
                 <papertitle><strong>FC-Planner: A Skeleton-guided Planning Framework for Fast Aerial Coverage of Complex 3D Scenes</strong>
@@ -233,7 +234,7 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
     <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
         <tr onmouseout="nightsight_stop()" onmouseover="nightsight_start()">
             <td style="padding:10px;width:25%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
-              <img src="../images/publications/CARIC.jpg" alt="CARIC Demonstration" style="border-style: none" >
+              <img src="{{ '/images/publications/CARIC.webp' | relative_url }}" alt="CARIC Demonstration" width="840" height="470" loading="lazy" decoding="async">
             </td>
             <td style="padding:10px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
                 <papertitle><strong>Cooperative Aerial Robot Inspection Challenge: A Benchmark for Heterogeneous Multi-UAV Planning and Lessons Learned</strong>

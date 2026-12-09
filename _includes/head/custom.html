@@ -45,20 +45,13 @@
   }
 
   #main .page.page--full {
+    float: none;
+    width: 100%;
+    max-width: 930px;
+    margin-inline: auto;
+    padding-inline: 0;
     font-family: var(--about-font-stack);
     color: var(--about-text-main);
-  }
-
-  @media (min-width: 1024px) {
-    #main .page.page--full {
-      float: none;
-      width: 100%;
-      max-width: 930px;
-      margin-left: auto;
-      margin-right: auto;
-      padding-left: 0;
-      padding-right: 0;
-    }
   }
 
   .about-intro-hero {
@@ -429,7 +422,7 @@
     align-items: center;
   }
 
-  .project-card__media img {
+  .project-card__media > :is(img, video) {
     display: block;
     width: auto;
     max-width: 100%;
@@ -450,7 +443,7 @@
     align-items: center;
   }
 
-  .project-card__media--split img {
+  .project-card__media--split > :is(img, video) {
     width: auto;
     max-width: 100%;
     max-height: 250px;
@@ -497,11 +490,11 @@
       padding: 15px;
     }
 
-    .project-card__media img {
+    .project-card__media > :is(img, video) {
       max-height: 260px;
     }
 
-    .project-card__media--split img {
+    .project-card__media--split > :is(img, video) {
       max-height: 210px;
     }
 
@@ -523,23 +516,23 @@
   }
 
   .publication-list td[style*="width:25%"] {
-    width: 30% !important;
+    width: 32% !important;
   }
 
   .publication-list td[style*="width:75%"] {
-    width: 70% !important;
+    width: 68% !important;
   }
 
   .publication-list table tr > td:first-child {
-    width: 30% !important;
+    width: 32% !important;
   }
 
   .publication-list table tr > td:last-child {
-    width: 70% !important;
+    width: 68% !important;
   }
 
   .publication-list td[style*="width:25%"] > img[src*="images/publications/"],
-  .publication-list .publication-video {
+  .publication-list .demo-video {
     display: block;
     width: 100%;
     max-width: none;
@@ -549,20 +542,9 @@
     object-fit: contain;
   }
 
-  @media (max-width: 1100px) and (min-width: 761px) {
-    .publication-list td[style*="width:25%"],
-    .publication-list table tr > td:first-child {
-      width: 32% !important;
-    }
-
-    .publication-list td[style*="width:75%"],
-    .publication-list table tr > td:last-child {
-      width: 68% !important;
-    }
-  }
-
-  .publication-list .publication-video {
+  .publication-list .demo-video {
     border-radius: 10px;
+    border: 1px solid #e2e8f0;
   }
 
   img[src*="images/publications/"] {
@@ -653,7 +635,7 @@
     }
 
     .publication-list td[style*="width:25%"] img[src*="images/publications/"],
-    .publication-list .publication-video {
+    .publication-list .demo-video {
       width: 100%;
       max-width: 360px;
       height: auto;

@@ -1,0 +1,7 @@
+{% assign video_path = include.path | append: '.mp4' | relative_url %}
+{% assign poster_path = include.path | append: include.poster_extension | relative_url %}
+<video class="demo-video" width="{{ include.width }}" height="{{ include.height }}"
+       muted loop playsinline data-src="{{ video_path }}"
+       poster="{{ poster_path }}" aria-label="{{ include.label | escape }}">
+    <a href="{{ video_path }}">{{ include.label | escape }}</a>
+</video>
