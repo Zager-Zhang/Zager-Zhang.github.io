@@ -21,27 +21,24 @@
     --about-heading-main: #1a202c;
   }
 
-  /* 灰色加粗文字样式 */
   .gray-bold {
     color: gray;
     font-weight: bold;
   }
 
+  .page__content .about-section-title,
+  .publication-heading {
+    margin: var(--about-space-5) 0 var(--about-space-3);
+    padding-bottom: var(--about-space-2);
+    border-bottom: 1px solid #dce4ec;
+    scroll-margin-top: 90px;
+  }
+
   .about-section-title {
-    margin: 56px 0 28px;
-    padding-bottom: 10px;
-    border-bottom: 2px solid #e2e8f0;
     font-size: 1.4rem;
     font-weight: 700;
     letter-spacing: -0.01em;
     color: #2d3748;
-  }
-
-  .about-intro {
-    max-width: 930px;
-    margin: 0 auto var(--about-space-3);
-    font-family: var(--about-font-stack);
-    color: var(--about-text-main);
   }
 
   #main .page.page--full {
@@ -54,23 +51,42 @@
     color: var(--about-text-main);
   }
 
-  .about-intro-hero {
-    display: flex;
-    align-items: center;
-    gap: 40px;
+  .about-intro {
+    scroll-margin-top: 100px;
+    color: var(--about-text-muted);
+    line-height: 1.55;
   }
 
-  .about-intro-copy {
-    flex: 1;
-    min-width: 0;
+  .about-intro strong {
+    color: var(--about-text-main);
+  }
+
+  .about-intro-hero {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 12px 40px;
+    margin-bottom: 20px;
+  }
+
+  .about-intro-name {
+    margin: 0;
+    color: var(--about-heading-main);
+    font-size: 1.86rem;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+  }
+
+  .about-intro-name span {
+    white-space: nowrap;
   }
 
   .about-intro-side {
+    grid-area: 1 / 2 / 3 / 3;
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 12px;
-    flex-shrink: 0;
+    gap: 8px;
   }
 
   .about-intro-avatar {
@@ -78,40 +94,93 @@
     height: 170px;
     object-fit: cover;
     border-radius: 50%;
-    border: 4px solid #ffffff;
+    border: 4px solid #fff;
     box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
-    flex-shrink: 0;
   }
 
-  .about-intro-name {
-    margin: 0 0 var(--about-space-3);
-    color: var(--about-heading-main);
-    font-size: 1.86rem;
-    line-height: 1.2;
-    letter-spacing: -0.02em;
+  .about-education {
+    display: grid;
+    gap: 12px;
   }
 
-  .about-intro p {
-    margin: 0 0 var(--about-space-2);
-    color: var(--about-text-muted);
-    line-height: 1.64;
-    font-size: 1.05rem;
+  .about-school {
+    display: grid;
+    grid-template-columns: 2.6rem minmax(0, 1fr);
+    gap: 14px;
+    align-items: center;
   }
 
-  .about-intro-contact {
-    margin-top: var(--about-space-2);
+  .about-school img {
+    width: 2.6rem;
+    height: 2.6rem;
+    object-fit: contain;
   }
+
+  .about-school strong {
+    display: block;
+    font-size: 1.03rem;
+    line-height: 1.35;
+    text-wrap: balance;
+  }
+
+  .about-school p {
+    margin: 3px 0 0;
+    font-size: 0.92rem;
+    line-height: 1.4;
+    text-wrap: pretty;
+  }
+
+  .about-school a {
+    white-space: nowrap;
+  }
+
+  .about-details {
+    margin: 20px 0;
+    padding-top: 18px;
+    border-top: 1px solid #e2e8f0;
+    font-size: 0.95rem;
+  }
+
+  .about-details p {
+    margin: 0;
+    overflow-wrap: anywhere;
+    text-wrap: pretty;
+  }
+
+  .about-details p + p {
+    margin-top: 12px;
+  }
+
+  .about-focus-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px 24px;
+    margin: 10px 0 18px 2em;
+    padding: 0;
+    list-style: none;
+  }
+
+  .about-focus-list li {
+    position: relative;
+    margin: 0;
+    padding-left: 1.1em;
+    line-height: 1.55;
+  }
+
+  .about-focus-list li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: #4a5568;
+  }
+
 
   .about-intro-links {
     margin-top: var(--about-space-3);
     display: flex;
+    justify-content: center;
     flex-wrap: wrap;
     gap: 10px;
-  }
-
-  .about-intro-links--contact {
-    justify-content: center;
-    margin-top: 12px;
   }
 
   .about-intro-links a {
@@ -152,16 +221,25 @@
     flex-shrink: 0;
   }
 
-  .about-intro-links .sep {
-    display: none;
-  }
-
   .publication-highlight td {
     background-color: #edf8f4 !important;
   }
 
+  .publication-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .publication-heading .about-section-title {
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
   .publication-note {
-    margin: var(--about-space-1) 0 var(--about-space-4);
     display: flex;
     justify-content: flex-end;
     gap: var(--about-space-2);
@@ -515,20 +593,14 @@
     }
   }
 
-  .publication-list td[style*="width:25%"] {
-    width: 32% !important;
-  }
+  @media (min-width: 761px) {
+    .publication-list tr > td:first-child {
+      width: 32% !important;
+    }
 
-  .publication-list td[style*="width:75%"] {
-    width: 68% !important;
-  }
-
-  .publication-list table tr > td:first-child {
-    width: 32% !important;
-  }
-
-  .publication-list table tr > td:last-child {
-    width: 68% !important;
+    .publication-list tr > td:last-child {
+      width: 68% !important;
+    }
   }
 
   .publication-list td[style*="width:25%"] > img[src*="images/publications/"],
@@ -574,34 +646,52 @@
 
   @media (max-width: 760px) {
     .about-intro-hero {
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 14px;
+      gap: var(--about-space-3) 12px;
+    }
+
+    .about-intro-side {
+      grid-row: 1;
+      gap: 3px;
+      font-size: 0.88rem;
     }
 
     .about-intro-avatar {
-      width: 132px;
-      height: 132px;
+      width: clamp(80px, 23vw, 110px);
+      height: clamp(80px, 23vw, 110px);
       border-width: 3px;
     }
 
     .about-intro-name {
-      font-size: 1.7rem;
-      margin-bottom: var(--about-space-2);
+      font-size: clamp(1.4rem, 6.6vw, 1.7rem);
     }
 
-    .about-intro p {
+    .about-education {
+      grid-column: 1 / -1;
+    }
+
+    .about-school {
+      grid-template-columns: 2.15rem minmax(0, 1fr);
+      gap: 10px;
+      align-items: start;
+    }
+
+    .about-school img {
+      width: 2.15rem;
+      height: 2.15rem;
+      margin-top: 4px;
+    }
+
+    .about-details {
       font-size: 1rem;
-      line-height: 1.68;
+    }
+
+    .about-focus-list {
+      grid-template-columns: 1fr;
+      gap: 10px;
     }
 
     .about-intro-links {
       gap: 8px;
-      margin-top: var(--about-space-2);
-    }
-
-    .about-intro-links--contact {
-      justify-content: center;
     }
 
     .about-intro-links a {
@@ -609,13 +699,8 @@
       font-size: 0.86rem;
     }
 
-    .about-section-title {
-      margin-top: var(--about-space-4);
-    }
-
     .publication-note {
       justify-content: flex-start;
-      margin-bottom: var(--about-space-3);
     }
 
     .publication-list table,
@@ -632,6 +717,7 @@
 
     .publication-list table td[style*="width:75%"] {
       padding: 8px 12px 12px !important;
+      font-size: 0.88rem;
     }
 
     .publication-list td[style*="width:25%"] img[src*="images/publications/"],

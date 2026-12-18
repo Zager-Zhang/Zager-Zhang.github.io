@@ -6,36 +6,51 @@ redirect_from:
   - /about/
   - /about.html
 ---
-<a id="about"></a>
-
-<div class="about-intro">
+<div class="about-intro" id="about">
     <div class="about-intro-hero">
-        <div class="about-intro-copy">
-            <h1 class="about-intro-name">Mingjie Zhang (张明杰)</h1>
-
-            <p>I am a PhD student at <a href="https://www.hkust-gz.edu.cn/">The Hong Kong University of Science and Technology (Guangzhou)</a>, supervised by <a href="https://robotics-star.com/people">Prof. Boyu ZHOU</a> (周博宇) and <a href="https://personal.hkust-gz.edu.cn/junma/people-page.html">Prof. Jun MA</a> (马骏). I also work at <a href="https://robotics-star.com/people">STAR Robotics Lab</a>, Southern University of Science and Technology.</p>
-
-            <p>My research lies at the intersection of <strong>Robotics</strong> and <strong>Embodied AI</strong>.</p>
-        </div>
-
+        <h1 class="about-intro-name">Mingjie Zhang <span>(张明杰)</span></h1>
         <div class="about-intro-side">
             <img class="about-intro-avatar" src="{{ '/images/profile/zmj2.webp' | relative_url }}" alt="Mingjie Zhang profile photo" width="170" height="170">
+            <strong>Robotics</strong>
+        </div>
+        <div class="about-education">
+            <div class="about-school">
+                <img src="{{ '/images/icons/hkust-gz.png' | relative_url }}" alt="" width="77" height="119">
+                <div>
+                    <strong>The Hong Kong University of Science and Technology (Guangzhou)</strong>
+                    <p>PhD student &middot; Advised by <a href="https://robotics-star.com/people">Prof. Boyu ZHOU</a> and <a href="https://personal.hkust-gz.edu.cn/junma/people-page.html">Prof. Jun MA</a></p>
+                </div>
+            </div>
+            <div class="about-school">
+                <img src="{{ '/images/icons/sustech.png' | relative_url }}" alt="" width="190" height="189">
+                <div>
+                    <strong>Southern University of Science and Technology</strong>
+                    <p>Research Assistant &middot; <a href="https://robotics-star.com/people">STAR Robotics Lab</a></p>
+                </div>
+            </div>
+            <div class="about-school">
+                <img src="{{ '/images/icons/nwpu.png' | relative_url }}" alt="" width="63" height="63">
+                <div>
+                    <strong>Northwestern Polytechnical University</strong>
+                    <p>Bachelor’s degree &middot; Football Robot Base &middot; Humanoid Group</p>
+                </div>
+            </div>
         </div>
     </div>
-</div>
 
-Current focus includes:
-- <span class="gray-bold">Robot Navigation</span>  
-- <span class="gray-bold">Spatial Intelligence</span>  
-- <span class="gray-bold">Mobile Manipulation</span>  
-- <span class="gray-bold">Active Exploration/Reconstruction</span>  
+    <div class="about-details">
+        <p>Current focus includes:</p>
+        <ul class="about-focus-list">
+            <li><span class="gray-bold">Robot Navigation</span></li>
+            <li><span class="gray-bold">Spatial Intelligence</span></li>
+            <li><span class="gray-bold">Mobile Manipulation</span></li>
+            <li><span class="gray-bold">Agentic Systems</span></li>
+        </ul>
+        <p>Previous research includes <span class="gray-bold">Active Exploration/Reconstruction</span> and <span class="gray-bold">Swarm Intelligence</span>.</p>
+        <p>For research opportunities or collaborations, feel free to contact me at <a href="mailto:zagerzhang@gmail.com">zagerzhang@gmail.com</a> or <a href="mailto:mzhang472@connect.hkust-gz.edu.cn">mzhang472@connect.hkust-gz.edu.cn</a>.</p>
+    </div>
 
-I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</span>, <span class="gray-bold">Agentic Systems</span>, and <span class="gray-bold">Humanoid Robotics</span>.
-
-<div class="about-intro">
-    <p class="about-intro-contact">If you are interested in research opportunities or collaborations, feel free to reach out at <a href="mailto:zagerzhang@gmail.com">zagerzhang@gmail.com</a> or <a href="mailto:mzhang472@connect.hkust-gz.edu.cn">mzhang472@connect.hkust-gz.edu.cn</a>.</p>
-
-    <div class="about-intro-links about-intro-links--contact">
+    <div class="about-intro-links">
         <a href="mailto:{{ site.author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i><span>Email</span></a>
         <a href="{{ site.author.googlescholar }}"><i class="ai ai-google-scholar" aria-hidden="true"></i><span>Google Scholar</span></a>
         <a href="https://github.com/{{ site.author.github }}"><i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span></a>
@@ -47,14 +62,13 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
     </div>
 </div>
 
-<h2 class="about-section-title">Publications</h2>
-<a id="publications"></a>
-
-<div class="publication-note">
-    <span><strong>*</strong> equal contribution</span>
-    <span><strong>†</strong> corresponding author</span>
+<div class="publication-heading" id="publications">
+    <h2 class="about-section-title">Publications</h2>
+    <div class="publication-note">
+        <span><strong>*</strong> equal contribution</span>
+        <span><strong>†</strong> corresponding author</span>
+    </div>
 </div>
-
 
 <div class="publication-list">
     <table class="publication-highlight" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
@@ -259,8 +273,7 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
 </div>
 
 
-<h2 class="about-section-title">Service</h2>
-<a id="service"></a>
+<h2 class="about-section-title" id="service">Service</h2>
 
 <ul class="service-list">
     <li>
@@ -273,8 +286,7 @@ I am also interested in <span class="gray-bold">Vision-Language-Action (VLA)</sp
     </li>
 </ul>
 
-<h2 class="about-section-title">Selected Honors</h2>
-<a id="honors"></a>
+<h2 class="about-section-title" id="honors">Selected Honors</h2>
 
 <ul class="selected-honors">
     <li class="honor-featured">
