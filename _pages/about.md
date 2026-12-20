@@ -11,7 +11,7 @@ redirect_from:
         <h1 class="about-intro-name">Mingjie Zhang <span>(张明杰)</span></h1>
         <div class="about-intro-side">
             <img class="about-intro-avatar" src="{{ '/images/profile/zmj2.webp' | relative_url }}" alt="Mingjie Zhang profile photo" width="170" height="170">
-            <strong>Robotics</strong>
+            <strong class="about-robotics"><img src="{{ '/images/icons/robotics.svg' | relative_url }}" alt="" width="28" height="28"> Robotics</strong>
         </div>
         <div class="about-education">
             <div class="about-school">
