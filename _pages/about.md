@@ -83,7 +83,7 @@ redirect_from:
                 <br>
                 <em>arXiv Preprint, 2026.</em><br>
                 <a href="https://arxiv.org/abs/2612.09451"><img alt="Paper on arXiv" src="{{ '/images/icons/paper-arxiv.svg' | relative_url }}" width="87" height="20" /></a>
-                <a href="https://github.com/Robotics-STAR-Lab/SMART"><img alt="SMART on GitHub" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/SMART?logo=github&amp;label=GitHub"/></a>
+                <a href="https://github.com/Robotics-STAR-Lab/SMART"><img alt="SMART on GitHub" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/SMART?style=flat&amp;logo=github&amp;label=GitHub&amp;labelColor=454d56"/></a>
                 <a href="https://robotics-star.com/SMART/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-4A90E2?logo=googlechrome&amp;logoColor=white"/></a>
                 <a href="https://www.bilibili.com/video/BV1uoyfzLEkR/"><img alt="SMART overview on Bilibili" src="https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&amp;logoColor=white"/></a>
                 <a href="https://www.bilibili.com/video/BV1162mzVEED/"><img alt="SMART home demo on Bilibili" src="https://img.shields.io/badge/Home-Demo-FB7299?logo=bilibili&amp;logoColor=white"/></a>
@@ -141,7 +141,7 @@ redirect_from:
                 <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026. </em><br>
                 <a href="https://arxiv.org/abs/2603.07699"><img alt="Paper on arXiv" src="{{ '/images/icons/paper-arxiv.svg' | relative_url }}" width="87" height="20" /></a>
                 <a href="https://github.com/Robotics-STAR-Lab/C2-Explorer">
-                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/C2-Explorer" />
+                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/C2-Explorer?style=flat&amp;logo=github&amp;label=GitHub&amp;labelColor=454d56" />
                 </a>
                 <a href='https://robotics-star.com/C2-Explorer/'><img src='https://img.shields.io/badge/Project-Page-4A90E2?logo=googlechrome&logoColor=white' alt='Project Page'></a>
                 <a href='https://www.bilibili.com/video/BV1U5N3zgE4p/'><img src='https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&logoColor=white' alt='Video'></a>
@@ -163,7 +163,7 @@ redirect_from:
                 <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026. </em><br>
                 <a href="http://arxiv.org/abs/2603.10682"><img alt="Paper on arXiv" src="{{ '/images/icons/paper-arxiv.svg' | relative_url }}" width="87" height="20" /></a>
                 <a href="https://github.com/Robotics-STAR-Lab/OnFly">
-                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/OnFly" />
+                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/OnFly?style=flat&amp;logo=github&amp;label=GitHub&amp;labelColor=454d56" />
                 </a>
                 <a href='https://robotics-star.com/OnFly/'><img src='https://img.shields.io/badge/Project-Page-4A90E2?logo=googlechrome&logoColor=white' alt='Project Page'></a>
                 <a href="https://www.bilibili.com/video/BV1QpwczVEZt/"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&logoColor=white"/></a>
@@ -187,7 +187,7 @@ redirect_from:
                 <a href="https://arxiv.org/abs/2504.14478"><img alt="Paper on arXiv" src="{{ '/images/icons/paper-arxiv.svg' | relative_url }}" width="87" height="20" /></a>
                 <a href="https://ieeexplore.ieee.org/document/11150727"><img alt="IEEE" src="https://img.shields.io/badge/Paper-IEEE-003C71?style=flat&logo=ieee&logoColor=white"/></a>
                 <a href="https://github.com/Robotics-STAR-Lab/ApexNav">
-                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/ApexNav" />
+                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/ApexNav?style=flat&amp;logo=github&amp;label=GitHub&amp;labelColor=454d56" />
                 </a>
                 <a href='https://robotics-star.com/ApexNav'><img src='https://img.shields.io/badge/Project-Page-4A90E2?logo=googlechrome&logoColor=white' alt='Project Page'></a>
                 <a href="https://www.bilibili.com/video/BV1tJVgz4EJT"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&logoColor=white"/></a>
@@ -210,7 +210,7 @@ redirect_from:
                 <a href="https://arxiv.org/abs/2409.02738"><img alt="Paper on arXiv" src="{{ '/images/icons/paper-arxiv.svg' | relative_url }}" width="87" height="20" /></a>
                 <a href="https://ieeexplore.ieee.org/document/10801474"><img alt="IEEE" src="https://img.shields.io/badge/Paper-IEEE-003C71?style=flat&logo=ieee&logoColor=white"/></a>
                 <a href="https://github.com/Robotics-STAR-Lab/SOAR">
-                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/SOAR" />
+                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/SOAR?style=flat&amp;logo=github&amp;label=GitHub&amp;labelColor=454d56" />
                 </a>
                 <a href='https://robotics-star.com/SOAR/'><img src='https://img.shields.io/badge/Project-Page-4A90E2?logo=googlechrome&logoColor=white' alt='Project Page'></a>
                 <a href="https://www.bilibili.com/video/BV1G1421Q79m"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&logoColor=white"/></a>
@@ -238,7 +238,7 @@ redirect_from:
                 </a>
                 <a href="https://ieeexplore.ieee.org/document/10610621"><img alt="IEEE" src="https://img.shields.io/badge/Paper-IEEE-003C71?style=flat&logo=ieee&logoColor=white"/></a>
                 <a href="https://github.com/HKUST-Aerial-Robotics/FC-Planner">
-                    <img alt="Code" src="https://img.shields.io/github/stars/HKUST-Aerial-Robotics/FC-Planner" />
+                    <img alt="Code" src="https://img.shields.io/github/stars/HKUST-Aerial-Robotics/FC-Planner?style=flat&amp;logo=github&amp;label=GitHub&amp;labelColor=454d56" />
                 </a>
                 <a href='https://hkust-aerial-robotics.github.io/FC-Planner/'>
                     <img src='https://img.shields.io/badge/Project-Page-4A90E2?logo=googlechrome&logoColor=white' alt='Project Page'>
