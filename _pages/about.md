@@ -83,10 +83,10 @@ redirect_from:
                 <br>
                 <em>arXiv Preprint, 2026.</em><br>
                 <a href="https://arxiv.org/abs/2612.09451"><img alt="Paper on arXiv" src="{{ '/images/icons/paper-arxiv.svg' | relative_url }}" width="87" height="20" /></a>
-                <a href="https://github.com/Robotics-STAR-Lab/SMART"><img alt="SMART on GitHub" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/SMART?style=flat&amp;logo=github&amp;label=GitHub&amp;labelColor=454d56"/></a>
-                <a href="https://robotics-star.com/SMART/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-4A90E2?logo=googlechrome&amp;logoColor=white"/></a>
-                <a href="https://www.bilibili.com/video/BV1uoyfzLEkR/"><img alt="SMART overview on Bilibili" src="https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&amp;logoColor=white"/></a>
-                <a href="https://www.bilibili.com/video/BV1162mzVEED/"><img alt="SMART home demo on Bilibili" src="https://img.shields.io/badge/Home-Demo-FB7299?logo=bilibili&amp;logoColor=white"/></a>
+                <a href="https://github.com/Robotics-STAR-Lab/SMART"><img alt="SMART on GitHub" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/SMART?logo=github&amp;label=GitHub"/></a>
+                <a href="https://robotics-star.com/SMART/"><img alt="Project Page" src="{{ '/images/icons/project-page.svg' | relative_url }}" width="108" height="20" /></a>
+                <a href="https://www.bilibili.com/video/BV1uoyfzLEkR/"><img alt="SMART overview on Bilibili" src="{{ '/images/icons/video-bilibili.svg' | relative_url }}" width="106" height="20" /></a>
+                <a href="https://www.bilibili.com/video/BV1162mzVEED/"><img alt="SMART home demo on Bilibili" src="{{ '/images/icons/home-demo.svg' | relative_url }}" width="108" height="20" /></a>
                 <br>
             </td>
         </tr>
@@ -104,7 +104,7 @@ redirect_from:
                 <br>
                 <em>Submitted to ICRA 2027.</em><br>
                 <a href="https://arxiv.org/abs/2611.30072"><img alt="Paper on arXiv" src="{{ '/images/icons/paper-arxiv.svg' | relative_url }}" width="87" height="20" /></a>
-                <a href="https://www.bilibili.com/video/BV1tHaA6qEao/"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&logoColor=white"/></a>
+                <a href="https://www.bilibili.com/video/BV1tHaA6qEao/"><img alt="Video Bilibili" src="{{ '/images/icons/video-bilibili.svg' | relative_url }}" width="106" height="20" /></a>
                 <br>
             </td>
         </tr>
@@ -122,7 +122,7 @@ redirect_from:
                 <br>
                 <em>arXiv Preprint, 2026. </em><br>
                 <a href="https://arxiv.org/abs/2604.05430"><img alt="Paper on arXiv" src="{{ '/images/icons/paper-arxiv.svg' | relative_url }}" width="87" height="20" /></a>
-                <a href="https://www.youtube.com/playlist?list=PLP8ODnrItLYElLIj5ccyav-XfCGXY0pJf"><img alt="YouTube" src="https://img.shields.io/badge/Video-YouTube-FF0000?style=flat&logo=youtube&logoColor=white"/></a>
+                <a href="https://www.youtube.com/playlist?list=PLP8ODnrItLYElLIj5ccyav-XfCGXY0pJf"><img alt="Video YouTube" src="{{ '/images/icons/video-youtube.svg' | relative_url }}" width="120" height="20" /></a>
                 <br>
             </td>
         </tr>
@@ -141,10 +141,10 @@ redirect_from:
                 <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026. </em><br>
                 <a href="https://arxiv.org/abs/2603.07699"><img alt="Paper on arXiv" src="{{ '/images/icons/paper-arxiv.svg' | relative_url }}" width="87" height="20" /></a>
                 <a href="https://github.com/Robotics-STAR-Lab/C2-Explorer">
-                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/C2-Explorer?style=flat&amp;logo=github&amp;label=GitHub&amp;labelColor=454d56" />
+                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/C2-Explorer" />
                 </a>
-                <a href='https://robotics-star.com/C2-Explorer/'><img src='https://img.shields.io/badge/Project-Page-4A90E2?logo=googlechrome&logoColor=white' alt='Project Page'></a>
-                <a href='https://www.bilibili.com/video/BV1U5N3zgE4p/'><img src='https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&logoColor=white' alt='Video'></a>
+                <a href='https://robotics-star.com/C2-Explorer/'><img alt="Project Page" src="{{ '/images/icons/project-page.svg' | relative_url }}" width="108" height="20" /></a>
+                <a href='https://www.bilibili.com/video/BV1U5N3zgE4p/'><img alt="Video Bilibili" src="{{ '/images/icons/video-bilibili.svg' | relative_url }}" width="106" height="20" /></a>
                 <br>
             </td>
         </tr>
@@ -163,10 +163,10 @@ redirect_from:
                 <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2026. </em><br>
                 <a href="http://arxiv.org/abs/2603.10682"><img alt="Paper on arXiv" src="{{ '/images/icons/paper-arxiv.svg' | relative_url }}" width="87" height="20" /></a>
                 <a href="https://github.com/Robotics-STAR-Lab/OnFly">
-                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/OnFly?style=flat&amp;logo=github&amp;label=GitHub&amp;labelColor=454d56" />
+                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/OnFly" />
                 </a>
-                <a href='https://robotics-star.com/OnFly/'><img src='https://img.shields.io/badge/Project-Page-4A90E2?logo=googlechrome&logoColor=white' alt='Project Page'></a>
-                <a href="https://www.bilibili.com/video/BV1QpwczVEZt/"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&logoColor=white"/></a>
+                <a href='https://robotics-star.com/OnFly/'><img alt="Project Page" src="{{ '/images/icons/project-page.svg' | relative_url }}" width="108" height="20" /></a>
+                <a href="https://www.bilibili.com/video/BV1QpwczVEZt/"><img alt="Video Bilibili" src="{{ '/images/icons/video-bilibili.svg' | relative_url }}" width="106" height="20" /></a>
                 <br>
             </td>
         </tr>
@@ -185,12 +185,12 @@ redirect_from:
                 <em>IEEE Robotics and Automation Letters (RAL), 2025. <br>
                 IEEE International Conference on Robotics and Automation (ICRA), 2026. </em><br>
                 <a href="https://arxiv.org/abs/2504.14478"><img alt="Paper on arXiv" src="{{ '/images/icons/paper-arxiv.svg' | relative_url }}" width="87" height="20" /></a>
-                <a href="https://ieeexplore.ieee.org/document/11150727"><img alt="IEEE" src="https://img.shields.io/badge/Paper-IEEE-003C71?style=flat&logo=ieee&logoColor=white"/></a>
+                <a href="https://ieeexplore.ieee.org/document/11150727"><img alt="Paper IEEE" src="{{ '/images/icons/paper-ieee.svg' | relative_url }}" width="98" height="20" /></a>
                 <a href="https://github.com/Robotics-STAR-Lab/ApexNav">
-                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/ApexNav?style=flat&amp;logo=github&amp;label=GitHub&amp;labelColor=454d56" />
+                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/ApexNav" />
                 </a>
-                <a href='https://robotics-star.com/ApexNav'><img src='https://img.shields.io/badge/Project-Page-4A90E2?logo=googlechrome&logoColor=white' alt='Project Page'></a>
-                <a href="https://www.bilibili.com/video/BV1tJVgz4EJT"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&logoColor=white"/></a>
+                <a href='https://robotics-star.com/ApexNav'><img alt="Project Page" src="{{ '/images/icons/project-page.svg' | relative_url }}" width="108" height="20" /></a>
+                <a href="https://www.bilibili.com/video/BV1tJVgz4EJT"><img alt="Video Bilibili" src="{{ '/images/icons/video-bilibili.svg' | relative_url }}" width="106" height="20" /></a>
                 <br>
             </td>
         </tr>
@@ -208,13 +208,13 @@ redirect_from:
                 <br>
                 <em>IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), 2024. <strong><font color="red">(Oral)</font></strong> </em><br>
                 <a href="https://arxiv.org/abs/2409.02738"><img alt="Paper on arXiv" src="{{ '/images/icons/paper-arxiv.svg' | relative_url }}" width="87" height="20" /></a>
-                <a href="https://ieeexplore.ieee.org/document/10801474"><img alt="IEEE" src="https://img.shields.io/badge/Paper-IEEE-003C71?style=flat&logo=ieee&logoColor=white"/></a>
+                <a href="https://ieeexplore.ieee.org/document/10801474"><img alt="Paper IEEE" src="{{ '/images/icons/paper-ieee.svg' | relative_url }}" width="98" height="20" /></a>
                 <a href="https://github.com/Robotics-STAR-Lab/SOAR">
-                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/SOAR?style=flat&amp;logo=github&amp;label=GitHub&amp;labelColor=454d56" />
+                    <img alt="Code" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/SOAR" />
                 </a>
-                <a href='https://robotics-star.com/SOAR/'><img src='https://img.shields.io/badge/Project-Page-4A90E2?logo=googlechrome&logoColor=white' alt='Project Page'></a>
-                <a href="https://www.bilibili.com/video/BV1G1421Q79m"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&logoColor=white"/></a>
-                <a href="https://www.bilibili.com/video/BV1wEyHYjEAq"><img alt="Bilibili" src="https://img.shields.io/badge/Talk-Bilibili-purple"/></a>
+                <a href='https://robotics-star.com/SOAR/'><img alt="Project Page" src="{{ '/images/icons/project-page.svg' | relative_url }}" width="108" height="20" /></a>
+                <a href="https://www.bilibili.com/video/BV1G1421Q79m"><img alt="Video Bilibili" src="{{ '/images/icons/video-bilibili.svg' | relative_url }}" width="106" height="20" /></a>
+                <a href="https://www.bilibili.com/video/BV1wEyHYjEAq"><img alt="Talk Bilibili" src="{{ '/images/icons/talk-bilibili.svg' | relative_url }}" width="81" height="20" /></a>
                 <br>
             </td>
         </tr>
@@ -236,18 +236,18 @@ redirect_from:
                 <a href='https://arxiv.org/pdf/2309.13882.pdf'>
                     <img alt="Paper on arXiv" src="{{ '/images/icons/paper-arxiv.svg' | relative_url }}" width="87" height="20" />
                 </a>
-                <a href="https://ieeexplore.ieee.org/document/10610621"><img alt="IEEE" src="https://img.shields.io/badge/Paper-IEEE-003C71?style=flat&logo=ieee&logoColor=white"/></a>
+                <a href="https://ieeexplore.ieee.org/document/10610621"><img alt="Paper IEEE" src="{{ '/images/icons/paper-ieee.svg' | relative_url }}" width="98" height="20" /></a>
                 <a href="https://github.com/HKUST-Aerial-Robotics/FC-Planner">
-                    <img alt="Code" src="https://img.shields.io/github/stars/HKUST-Aerial-Robotics/FC-Planner?style=flat&amp;logo=github&amp;label=GitHub&amp;labelColor=454d56" />
+                    <img alt="Code" src="https://img.shields.io/github/stars/HKUST-Aerial-Robotics/FC-Planner" />
                 </a>
                 <a href='https://hkust-aerial-robotics.github.io/FC-Planner/'>
-                    <img src='https://img.shields.io/badge/Project-Page-4A90E2?logo=googlechrome&logoColor=white' alt='Project Page'>
+                    <img alt="Project Page" src="{{ '/images/icons/project-page.svg' | relative_url }}" width="108" height="20" />
                 </a>
                 <a href="https://www.youtube.com/watch?v=U-X4OddXI88">
-                    <img alt="YouTube" src="https://img.shields.io/badge/Video-YouTube-FF0000?style=flat&logo=youtube&logoColor=white"/>
+                    <img alt="Video YouTube" src="{{ '/images/icons/video-youtube.svg' | relative_url }}" width="120" height="20" />
                 </a>
                 <a href="https://www.bilibili.com/video/BV1Fr421j7oC/?spm_id_from=333.999.0.0&vd_source=0af61c122e5e37c944053b57e313025a">
-                    <img alt="Talk" src="https://img.shields.io/badge/Talk-BiliBili-purple"/>
+                    <img alt="Talk Bilibili" src="{{ '/images/icons/talk-bilibili.svg' | relative_url }}" width="81" height="20" />
                 </a>
                 <br>
             </td>
@@ -266,9 +266,9 @@ redirect_from:
                 <br>
                 <em>IEEE Robotics Automation & Magazine (RAM), 2025. </em><br>
                 <a href="https://arxiv.org/abs/2501.06566"><img alt="Paper on arXiv" src="{{ '/images/icons/paper-arxiv.svg' | relative_url }}" width="87" height="20" /></a>
-                <a href="https://ieeexplore.ieee.org/document/11079769"><img alt="IEEE" src="https://img.shields.io/badge/Paper-IEEE-003C71?style=flat&logo=ieee&logoColor=white"/></a>
-                <a href='https://ntu-aris.github.io/caric/'><img src='https://img.shields.io/badge/Project-Page-4A90E2?logo=googlechrome&logoColor=white' alt='Project Page'></a>
-                <a href="https://www.youtube.com/watch?v=8u5hj2oZ-VY&t=66s"><img alt="Youtube" src="https://img.shields.io/badge/Video-YouTube-FF0000?style=flat&logo=youtube&logoColor=white"/></a>
+                <a href="https://ieeexplore.ieee.org/document/11079769"><img alt="Paper IEEE" src="{{ '/images/icons/paper-ieee.svg' | relative_url }}" width="98" height="20" /></a>
+                <a href='https://ntu-aris.github.io/caric/'><img alt="Project Page" src="{{ '/images/icons/project-page.svg' | relative_url }}" width="108" height="20" /></a>
+                <a href="https://www.youtube.com/watch?v=8u5hj2oZ-VY&t=66s"><img alt="Video YouTube" src="{{ '/images/icons/video-youtube.svg' | relative_url }}" width="120" height="20" /></a>
                 <br>
             </td>
         </tr>
