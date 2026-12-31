@@ -77,13 +77,16 @@ redirect_from:
               {% include demo-video.html path="/images/publications/smart_exploration" label="SMART robot exploring a home and building scene memory" width=640 height=360 poster_extension=".jpg" %}
             </td>
             <td style="padding:10px;width:75%;vertical-align:middle;border-left-style:none;border-bottom-style:none;border-top-style:none;border-right-style:none">
-                <papertitle class="papertitle--compact"><strong>Self-Refining Scene Memory toward Open-World Robot Autonomy</strong></papertitle>
+                <papertitle class="papertitle--compact"><strong>SMART: Self-Refining Scene Memory toward Open-World Robot Autonomy</strong></papertitle>
                 <br>
                 <strong><u>Mingjie Zhang*</u></strong>, Tengkai Zhuang*, Xinlu Yan, Chengkai Wu, Guiyong Zheng, Jinni Zhou, Jie Mei, Jun Ma, Boyu Zhou†
                 <br>
                 <em>arXiv Preprint, 2026.</em><br>
                 <a href="https://arxiv.org/abs/2612.09451"><img alt="Paper" src="https://img.shields.io/badge/Paper-arXiv-b31b1b?logo=arxiv&logoColor=white"/></a>
-                <a href="https://www.bilibili.com/video/BV1uoyfzLEkR/"><img alt="Bilibili" src="https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&logoColor=white"/></a>
+                <a href="https://github.com/Robotics-STAR-Lab/SMART"><img alt="SMART on GitHub" src="https://img.shields.io/github/stars/Robotics-STAR-Lab/SMART?logo=github&amp;label=GitHub"/></a>
+                <a href="https://robotics-star.com/SMART/"><img alt="Project Page" src="https://img.shields.io/badge/Project-Page-4A90E2?logo=googlechrome&amp;logoColor=white"/></a>
+                <a href="https://www.bilibili.com/video/BV1uoyfzLEkR/"><img alt="SMART overview on Bilibili" src="https://img.shields.io/badge/Video-Bilibili-FB7299?logo=bilibili&amp;logoColor=white"/></a>
+                <a href="https://www.bilibili.com/video/BV1162mzVEED/"><img alt="SMART home demo on Bilibili" src="https://img.shields.io/badge/Home-Demo-FB7299?logo=bilibili&amp;logoColor=white"/></a>
                 <br>
             </td>
         </tr>
